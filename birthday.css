@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #f4e8ff, #ffe4ef);
+    color: #39213f;
+    min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #9d3978;
+}
+
+.back-btn {
+    text-decoration: none;
+    color: #963b78;
+    background: white;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 5px 18px rgba(100, 40, 100, 0.08);
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #963b78;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* MAIN */
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px 40px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.tag {
+    display: inline-block;
+    color: #b34d91;
+    background: white;
+    padding: 9px 20px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    margin-bottom: 15px;
+}
+
+.heading h1 span {
+    color: #c04c91;
+}
+
+.heading p {
+    color: #826d83;
+    font-size: 14px;
+}
+
+/* CARD GRID */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.design-card {
+    position: relative;
+    padding: 30px 23px;
+    min-height: 360px;
+    border-radius: 25px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid white;
+    box-shadow: 0 15px 40px rgba(100, 45, 100, 0.09);
+    transition: 0.35s ease;
+}
+
+.available-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 22px 45px rgba(190, 65, 140, 0.18);
+}
+
+.design-image {
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+    background: linear-gradient(135deg, #ffe3f0, #f2e4ff);
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.status {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 13px;
+}
+
+.available {
+    background: #e5f8ec;
+    color: #29965b;
+}
+
+.coming {
+    background: #eee4f1;
+    color: #966b9b;
+}
+
+.design-card h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.design-card p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #88758a;
+    margin-bottom: 20px;
+}
+
+.card-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #c34d96, #8d4ab2);
+    padding: 11px 25px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    transform: scale(1.06);
+}
+
+.locked-card {
+    opacity: 0.65;
+}
+
+.locked-card button {
+    border: none;
+    background: #eee4f1;
+    color: #966b9b;
+    padding: 11px 25px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: not-allowed;
+}
+
+/* PREVIEW SECTION */
+
+.preview-section {
+    text-align: center;
+    margin-top: 100px;
+    padding: 55px 25px;
+    background: rgba(255, 255, 255, 0.55);
+    border-radius: 30px;
+    border: 1px solid white;
+}
+
+.preview-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.preview-text {
+    color: #826d83;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+/* PREVIEW CARD */
+
+.preview-box {
+    max-width: 430px;
+    margin: auto;
+    padding: 45px 20px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #fff0f7, #f0e3ff);
+    border: 2px solid white;
+    box-shadow: 0 15px 35px rgba(150, 60, 130, 0.12);
+}
+
+.preview-cake {
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+
+.preview-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: #b13d86;
+    margin-bottom: 12px;
+}
+
+.preview-box p {
+    font-size: 13px;
+    color: #826d83;
+}
+
+.preview-balloons {
+    font-size: 35px;
+    margin-top: 25px;
+}
+
+/* REVIEWS */
+
+.review-section {
+    margin-top: 65px;
+}
+
+.review-section h2,
+.video-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.review-section p {
+    color: #88758a;
+    font-size: 13px;
+}
+
+/* VIDEO */
+
+.video-section {
+    margin-top: 55px;
+}
+
+.video-box {
+    max-width: 650px;
+    min-height: 230px;
+    margin: 20px auto;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #3b2345, #8d4a88);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    padding: 25px;
+}
+
+.video-box p {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.video-box span {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* GET BUTTON */
+
+.get-btn {
+    border: none;
+    background: #b9a4ba;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 35px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 25px;
+    cursor: not-allowed;
+}
+
+.coming-note {
+    color: #a17b9c;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #a17b9c;
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .container {
+        padding: 45px 18px 30px;
+    }
+
+    .heading {
+        margin-bottom: 35px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .design-card {
+        min-height: 340px;
+    }
+
+    .preview-section {
+        margin-top: 65px;
+        padding: 40px 15px;
+    }
+
+    .preview-section h2 {
+        font-size: 28px;
+    }
+
+    .preview-box {
+        padding: 35px 15px;
+    }
+
+    .video-box {
+        min-height: 190px;
+    }
+}
