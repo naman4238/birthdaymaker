@@ -1,0 +1,22 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "birthdaymaker",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+  "directory": "./",
+  "binding": "ASSETS",
+  "run_worker_first": ["/api", "/api/*"]
+},
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cardsbynaman-db",
+      "database_id": "83585aa4-14b0-4eba-adc8-857ce5701063"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
