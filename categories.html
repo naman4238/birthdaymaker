@@ -1,60 +1,251 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Choose Occasion | CardsByNaman</title>
+    <meta name="theme-color" content="#171329">
+
+    <title>Choose Your Occasion | CardsByNaman</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="categories.css">
 </head>
 
 <body>
 
+    <!-- NAVBAR -->
     <header class="navbar">
-        <div class="logo">🎁 CardsByNaman</div>
-        <a href="index.html" class="home-btn">← Home</a>
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">C</span>
+            CardsBy<span>Naman.</span>
+        </a>
+
+        <a href="index.html" class="home-btn">
+            <span>←</span> Back to Home
+        </a>
+
     </header>
 
-    <main class="container">
 
-        <div class="heading">
-            <span class="tag">MAKE SOMEONE FEEL SPECIAL ✨</span>
-            <h1>Choose Your <span>Occasion</span></h1>
-            <p>Select an occasion and create a beautiful surprise for someone special.</p>
-        </div>
+    <main>
 
-        <div class="category-grid">
+        <!-- HEADING -->
+        <section class="heading">
 
-            <a href="birthday.html" class="category-card birthday">
-                <div class="category-icon">🎂</div>
-                <h2>Birthday</h2>
-                <p>Create a memorable birthday surprise.</p>
-                <span class="available">Available Now →</span>
-            </a>
-
-            <div class="category-card locked">
-                <div class="category-icon">💍</div>
-                <div class="lock">🔒</div>
-                <h2>Anniversary</h2>
-                <p>Celebrate beautiful moments together.</p>
-                <span class="coming">COMING SOON</span>
+            <div class="heading-tag">
+                <span>✦</span> LET'S CREATE SOMETHING SPECIAL
             </div>
 
-            <div class="category-card locked">
-                <div class="category-icon">💌</div>
-                <div class="lock">🔒</div>
-                <h2>Sorry Cards</h2>
-                <p>Make things right with a special message.</p>
-                <span class="coming">COMING SOON</span>
+            <h1>
+                What's the
+                <span>occasion?</span>
+            </h1>
+
+            <p>
+                Every special moment deserves a beautiful surprise.
+                Choose an occasion to get started.
+            </p>
+
+            <div class="heading-decoration">
+                <span></span>
+                <i>✦</i>
+                <span></span>
             </div>
 
-        </div>
+        </section>
 
-        <div class="footer-note">
-            Made with ❤️ by CardsByNaman
-        </div>
+
+        <!-- CATEGORY SECTION -->
+        <section class="category-section">
+
+            <div class="category-grid">
+
+
+                <!-- BIRTHDAY -->
+                <a href="birthday.html" class="category-card birthday">
+
+                    <div class="card-top">
+
+                        <span class="category-number">01 / AVAILABLE</span>
+
+                        <span class="available-dot">
+                            <i></i> LIVE NOW
+                        </span>
+
+                    </div>
+
+                    <div class="birthday-art">
+
+                        <div class="birthday-circle"></div>
+
+                        <span class="art-star star-a">✦</span>
+                        <span class="art-star star-b">✧</span>
+                        <span class="art-star star-c">✦</span>
+
+                        <div class="birthday-cake">🎂</div>
+
+                        <div class="birthday-ribbon">
+                            MAKE A WISH!
+                        </div>
+
+                    </div>
+
+                    <div class="card-content">
+
+                        <div class="card-label">CELEBRATE THEIR DAY</div>
+
+                        <h2>Birthday</h2>
+
+                        <p>
+                            Create a magical birthday surprise
+                            filled with photos, music and memories.
+                        </p>
+
+                        <div class="card-action">
+                            Explore Birthday Designs
+                            <span>↗</span>
+                        </div>
+
+                    </div>
+
+                </a>
+
+
+                <!-- ANNIVERSARY -->
+                <div class="category-card locked">
+
+                    <div class="card-top">
+
+                        <span class="category-number">02 / COMING SOON</span>
+
+                        <span class="lock-icon">🔒</span>
+
+                    </div>
+
+                    <div class="anniversary-art">
+
+                        <div class="anniversary-circle"></div>
+
+                        <span class="art-star star-a">✧</span>
+                        <span class="art-star star-b">✦</span>
+
+                        <div class="anniversary-icon">💍</div>
+
+                        <div class="anniversary-ribbon">
+                            FOREVER & ALWAYS
+                        </div>
+
+                    </div>
+
+                    <div class="card-content">
+
+                        <div class="card-label">CELEBRATE TOGETHER</div>
+
+                        <h2>Anniversary</h2>
+
+                        <p>
+                            Celebrate beautiful journeys,
+                            special bonds and unforgettable moments.
+                        </p>
+
+                        <div class="card-action locked-action">
+                            Coming Soon
+                            <span>✦</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SORRY CARDS -->
+                <div class="category-card locked">
+
+                    <div class="card-top">
+
+                        <span class="category-number">03 / COMING SOON</span>
+
+                        <span class="lock-icon">🔒</span>
+
+                    </div>
+
+                    <div class="sorry-art">
+
+                        <div class="sorry-circle"></div>
+
+                        <span class="art-star star-a">✧</span>
+                        <span class="art-star star-b">✦</span>
+
+                        <div class="sorry-icon">💌</div>
+
+                        <div class="sorry-ribbon">
+                            WORDS THAT MATTER
+                        </div>
+
+                    </div>
+
+                    <div class="card-content">
+
+                        <div class="card-label">MAKE THINGS BETTER</div>
+
+                        <h2>Sorry Cards</h2>
+
+                        <p>
+                            Sometimes a little message can make
+                            a big difference. Say it beautifully.
+                        </p>
+
+                        <div class="card-action locked-action">
+                            Coming Soon
+                            <span>✦</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM MESSAGE -->
+        <section class="bottom-message">
+
+            <div class="bottom-icon">♡</div>
+
+            <div>
+                <h3>Every little surprise means something.</h3>
+                <p>Let's make someone's day a little more special.</p>
+            </div>
+
+        </section>
 
     </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="footer-logo">
+            CardsByNaman.
+        </a>
+
+        <p>Creating little moments of happiness.</p>
+
+        <div class="footer-bottom">
+            © 2026 CardsByNaman. Made with ♡
+        </div>
+
+    </footer>
 
 </body>
 </html>

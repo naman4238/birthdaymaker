@@ -1,17 +1,30 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Birthday Maker | Create a Surprise</title>
+    <meta name="theme-color" content="#171329">
+    <title>CardsByNaman | Create Beautiful Birthday Surprises</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
 
+    <!-- NAVBAR -->
     <header class="navbar">
-        <div class="logo">🎂 Birthday Maker</div>
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">C</span>
+            CardsBy<span>Naman.</span>
+        </a>
 
         <nav>
             <a href="#home">Home</a>
@@ -19,179 +32,385 @@
             <a href="#about">About</a>
         </nav>
 
-        <button class="nav-btn">Get Started</button>
+        <button class="nav-btn" onclick="startCreating()">
+            Start Creating <span>↗</span>
+        </button>
+
     </header>
 
+
     <main>
+
+        <!-- HERO SECTION -->
         <section class="hero" id="home">
 
             <div class="hero-content">
-                <span class="tag">✨ Make Every Birthday Special</span>
+
+                <div class="hero-tag">
+                    <span class="live-dot"></span>
+                    YOUR IDEAS, YOUR MEMORIES, YOUR WEBSITE
+                </div>
 
                 <h1>
-                    Create Beautiful
-                    <span>Birthday Surprises!</span>
+                    Make their day
+                    <span>extraordinary.</span>
                 </h1>
 
-                <p>
-                    Create personalized birthday websites in just 5 minutes.
-                    Add photos, names and music to make someone's day unforgettable.
+                <p class="hero-description">
+                    Turn your beautiful memories into a surprise
+                    they'll never forget. Create a personalized
+                    birthday website in just 5 minutes.
                 </p>
 
-                <button class="main-btn" onclick="startCreating()">
-                    Create Your Website →
-                </button>
+                <div class="hero-actions">
 
-                <div class="hero-note">
-                    💗 Easy to create &nbsp; • &nbsp; 🎁 Made with love
+                    <button class="main-btn" onclick="startCreating()">
+                        Create Your Website
+                        <span>→</span>
+                    </button>
+
+                    <a href="#templates" class="secondary-btn">
+                        Explore Designs
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-trust">
+
+                    <div class="trust-icon">✦</div>
+
+                    <div>
+                        <strong>Made for special people</strong>
+                        <span>Every surprise tells a story.</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO PREVIEW -->
+            <div class="hero-visual">
+
+                <div class="visual-glow"></div>
+
+                <div class="floating-star star-one">✦</div>
+                <div class="floating-star star-two">✧</div>
+                <div class="floating-star star-three">✦</div>
+
+                <div class="preview-window">
+
+                    <div class="preview-top">
+
+                        <div class="window-dots">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <span>YOUR SPECIAL WEBSITE</span>
+
+                        <div class="preview-menu">•••</div>
+
+                    </div>
+
+                    <div class="preview-content">
+
+                        <div class="preview-label">
+                            A LITTLE SURPRISE FOR YOU
+                        </div>
+
+                        <div class="preview-decoration">
+                            🎈
+                        </div>
+
+                        <h2>
+                            Happy
+                            <span>Birthday!</span>
+                        </h2>
+
+                        <p>
+                            Today is all about you.
+                            Make every moment magical.
+                        </p>
+
+                        <div class="preview-cake">
+                            🎂
+                        </div>
+
+                        <div class="preview-line"></div>
+
+                        <div class="preview-bottom">
+                            MADE WITH ♡ JUST FOR YOU
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="floating-note note-one">
+                    <span>💗</span>
+                    Personal memories
+                </div>
+
+                <div class="floating-note note-two">
+                    <span>✨</span>
+                    Made with love
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURES STRIP -->
+        <section class="features-strip">
+
+            <div class="feature-item">
+                <span>📸</span>
+                <div>
+                    <strong>Your Photos</strong>
+                    <small>Memories that matter</small>
                 </div>
             </div>
 
-            <div class="hero-visual">
-                <div class="birthday-card">
-                    <div class="cake">🎂</div>
-                    <h2>Happy Birthday!</h2>
-                    <p>Make someone's day magical ✨</p>
-                    <div class="balloons">🎈 🎀 🎈</div>
+            <div class="feature-item">
+                <span>🎵</span>
+                <div>
+                    <strong>Your Music</strong>
+                    <small>Set the perfect mood</small>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <span>💌</span>
+                <div>
+                    <strong>Your Message</strong>
+                    <small>Words from the heart</small>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <span>🔗</span>
+                <div>
+                    <strong>Share Anywhere</strong>
+                    <small>One special link</small>
                 </div>
             </div>
 
         </section>
 
+
+        <!-- TEMPLATES SECTION -->
         <section class="templates" id="templates">
-            <span class="tag">OUR DESIGNS</span>
-            <h2>Choose Your Birthday Style</h2>
-            <p>Beautiful surprises for your special people.</p>
+
+            <div class="section-heading">
+
+                <div class="section-tag">
+                    THE COLLECTION
+                </div>
+
+                <h2>
+                    Every birthday deserves
+                    <span>a beautiful design.</span>
+                </h2>
+
+                <p>
+                    Choose a style that matches their personality
+                    and create something unforgettable.
+                </p>
+
+            </div>
+
 
             <div class="template-grid">
+
+                <!-- TEMPLATE 1 -->
                 <div class="template-card">
-                    <div class="template-icon">🎀</div>
-                    <h3>Lovely Birthday</h3>
-                    <p>Sweet and beautiful birthday surprises.</p>
+
+                    <div class="template-preview lovely-preview">
+
+                        <div class="mini-browser">
+                            <span></span><span></span><span></span>
+                        </div>
+
+                        <div class="lovely-art">
+                            <span class="mini-decoration">✿</span>
+                            <div class="mini-cake">🎂</div>
+                            <h3>Happy Birthday</h3>
+                            <p>To someone special ♡</p>
+                            <div class="mini-ribbon">A LITTLE SURPRISE</div>
+                        </div>
+
+                        <div class="template-number">01</div>
+
+                    </div>
+
+                    <div class="template-info">
+
+                        <div>
+                            <h3>Lovely Moments</h3>
+                            <p>Soft, sweet and full of emotions.</p>
+                        </div>
+
+                        <span class="template-arrow">↗</span>
+
+                    </div>
+
                 </div>
 
+
+                <!-- TEMPLATE 2 -->
                 <div class="template-card">
-                    <div class="template-icon">🎉</div>
-                    <h3>Party Celebration</h3>
-                    <p>Colorful designs full of happiness.</p>
+
+                    <div class="template-preview party-preview">
+
+                        <div class="mini-browser">
+                            <span></span><span></span><span></span>
+                        </div>
+
+                        <div class="party-art">
+
+                            <div class="party-confetti">✦ ✧ ✦</div>
+
+                            <div class="party-cake">🎉</div>
+
+                            <h3>LET'S CELEBRATE!</h3>
+
+                            <p>It's your special day!</p>
+
+                            <div class="party-balloons">🎈 🎈 🎈</div>
+
+                        </div>
+
+                        <div class="template-number">02</div>
+
+                    </div>
+
+                    <div class="template-info">
+
+                        <div>
+                            <h3>Party Celebration</h3>
+                            <p>Bold colours and endless happiness.</p>
+                        </div>
+
+                        <span class="template-arrow">↗</span>
+
+                    </div>
+
                 </div>
 
+
+                <!-- TEMPLATE 3 -->
                 <div class="template-card">
-                    <div class="template-icon">💌</div>
-                    <h3>Special Memories</h3>
-                    <p>Turn your photos into beautiful memories.</p>
+
+                    <div class="template-preview memory-preview">
+
+                        <div class="mini-browser">
+                            <span></span><span></span><span></span>
+                        </div>
+
+                        <div class="memory-art">
+
+                            <div class="memory-label">
+                                OUR LITTLE WORLD
+                            </div>
+
+                            <div class="memory-photo-grid">
+                                <div>📸</div>
+                                <div>🌸</div>
+                                <div>💗</div>
+                            </div>
+
+                            <h3>Beautiful Memories</h3>
+
+                            <p>Every picture has a story.</p>
+
+                            <div class="memory-heart">♡</div>
+
+                        </div>
+
+                        <div class="template-number">03</div>
+
+                    </div>
+
+                    <div class="template-info">
+
+                        <div>
+                            <h3>Memory Collection</h3>
+                            <p>Turn special moments into magic.</p>
+                        </div>
+
+                        <span class="template-arrow">↗</span>
+
+                    </div>
+
                 </div>
+
             </div>
+
+
+            <div class="templates-bottom">
+
+                <span>More beautiful designs coming soon.</span>
+
+                <button onclick="startCreating()">
+                    Create Your Surprise →
+                </button>
+
+            </div>
+
         </section>
 
+
+        <!-- ABOUT SECTION -->
         <section class="about" id="about">
-            <h2>Make Every Moment Special ❤️</h2>
-            <p>Your memories. Your design. Your surprise.</p>
+
+            <div class="about-decoration">✦</div>
+
+            <div class="about-content">
+
+                <span class="about-tag">A LITTLE ABOUT US</span>
+
+                <h2>
+                    Not just a website.
+                    <span>A memory that stays.</span>
+                </h2>
+
+                <p>
+                    Some moments deserve more than just a message.
+                    Give your favourite people a personalized digital
+                    surprise filled with photos, music and memories.
+                </p>
+
+                <button onclick="startCreating()" class="about-btn">
+                    Make Someone Smile ♡
+                </button>
+
+            </div>
+
         </section>
+
     </main>
 
+
+    <!-- FOOTER -->
     <footer>
-        © 2026 Birthday Maker. Made with ❤️
+
+        <a href="#home" class="footer-logo">
+            CardsByNaman.
+        </a>
+
+        <p>
+            Creating little moments of happiness.
+        </p>
+
+        <div class="footer-bottom">
+            © 2026 CardsByNaman. Made with ♡
+        </div>
+
     </footer>
 
 </body>
-=======
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Birthday Maker | Create a Surprise</title>
-
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-</head>
-<body>
-
-    <header class="navbar">
-        <div class="logo">🎂 Birthday Maker</div>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#templates">Templates</a>
-            <a href="#about">About</a>
-        </nav>
-
-        <button class="nav-btn">Get Started</button>
-    </header>
-
-    <main>
-        <section class="hero" id="home">
-
-            <div class="hero-content">
-                <span class="tag">✨ Make Every Birthday Special</span>
-
-                <h1>
-                    Create Beautiful
-                    <span>Birthday Surprises!</span>
-                </h1>
-
-                <p>
-                    Create personalized birthday websites in just 5 minutes.
-                    Add photos, names and music to make someone's day unforgettable.
-                </p>
-
-                <button class="main-btn" onclick="startCreating()">
-                    Create Your Website →
-                </button>
-
-                <div class="hero-note">
-                    💗 Easy to create &nbsp; • &nbsp; 🎁 Made with love
-                </div>
-            </div>
-
-            <div class="hero-visual">
-                <div class="birthday-card">
-                    <div class="cake">🎂</div>
-                    <h2>Happy Birthday!</h2>
-                    <p>Make someone's day magical ✨</p>
-                    <div class="balloons">🎈 🎀 🎈</div>
-                </div>
-            </div>
-
-        </section>
-
-        <section class="templates" id="templates">
-            <span class="tag">OUR DESIGNS</span>
-            <h2>Choose Your Birthday Style</h2>
-            <p>Beautiful surprises for your special people.</p>
-
-            <div class="template-grid">
-                <div class="template-card">
-                    <div class="template-icon">🎀</div>
-                    <h3>Lovely Birthday</h3>
-                    <p>Sweet and beautiful birthday surprises.</p>
-                </div>
-
-                <div class="template-card">
-                    <div class="template-icon">🎉</div>
-                    <h3>Party Celebration</h3>
-                    <p>Colorful designs full of happiness.</p>
-                </div>
-
-                <div class="template-card">
-                    <div class="template-icon">💌</div>
-                    <h3>Special Memories</h3>
-                    <p>Turn your photos into beautiful memories.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="about" id="about">
-            <h2>Make Every Moment Special ❤️</h2>
-            <p>Your memories. Your design. Your surprise.</p>
-        </section>
-    </main>
-
-    <footer>
-        © 2026 Birthday Maker. Made with ❤️
-    </footer>
-
-</body>
->>>>>>> origin/main
 </html>

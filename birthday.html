@@ -1,108 +1,447 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Birthday Cards | CardsByNaman</title>
+    <meta name="theme-color" content="#171329">
+
+    <title>Birthday Designs | CardsByNaman</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="birthday.css">
 </head>
 
 <body>
 
+    <!-- NAVBAR -->
     <header class="navbar">
-        <div class="logo">🎁 CardsByNaman</div>
-        <a href="categories.html" class="back-btn">← Back</a>
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">C</span>
+            CardsBy<span>Naman.</span>
+        </a>
+
+        <a href="categories.html" class="back-btn">
+            ← Back to Occasions
+        </a>
+
     </header>
 
-    <main class="container">
 
+    <main>
+
+        <!-- PAGE HEADING -->
         <section class="heading">
-            <span class="tag">MADE WITH LOVE ❤️</span>
-            <h1>Birthday <span>Cards</span></h1>
-            <p>Choose a beautiful birthday surprise for someone special.</p>
-        </section>
 
-        <!-- BIRTHDAY CARD OPTIONS -->
+            <span class="heading-tag">✦ THE BIRTHDAY COLLECTION</span>
 
-        <section class="card-grid">
+            <h1>
+                Make their birthday
+                <span>unforgettable.</span>
+            </h1>
 
-            <div class="design-card available-card">
-                <div class="design-image">🎂</div>
-                <span class="status available">AVAILABLE</span>
-                <h2>Lovely Birthday</h2>
-                <p>A beautiful surprise filled with memories.</p>
-                <a href="#card-preview" class="card-btn">View Card →</a>
-            </div>
-
-            <div class="design-card locked-card">
-                <div class="design-image">🎀</div>
-                <span class="status coming">COMING SOON 🔒</span>
-                <h2>Magical Birthday</h2>
-                <p>A magical birthday experience.</p>
-                <button disabled>Coming Soon</button>
-            </div>
-
-            <div class="design-card locked-card">
-                <div class="design-image">💝</div>
-                <span class="status coming">COMING SOON 🔒</span>
-                <h2>Special Memories</h2>
-                <p>A special collection of beautiful memories.</p>
-                <button disabled>Coming Soon</button>
-            </div>
-
-        </section>
-
-        <!-- SELECTED CARD PREVIEW -->
-
-        <section class="preview-section" id="card-preview">
-
-            <span class="tag">OUR FIRST DESIGN</span>
-
-            <h2>Lovely Birthday 🎂</h2>
-
-            <p class="preview-text">
-                A beautiful birthday surprise made with love.
-                Preview this design before choosing it.
+            <p>
+                Pick a beautiful design and turn your memories
+                into a surprise they'll always remember.
             </p>
 
-            <div class="preview-box">
-                <div class="preview-cake">🎂</div>
-                <h3>Happy Birthday!</h3>
-                <p>Make someone's day magical ✨</p>
-                <div class="preview-balloons">🎈 🎀 🎈</div>
+            <div class="heading-decoration">
+                <span></span> ✦ <span></span>
             </div>
 
-            <!-- REVIEWS -->
+        </section>
 
-            <div class="review-section">
-                <h2>Reviews ⭐</h2>
-                <p>Reviews will be displayed here.</p>
-            </div>
 
-            <!-- DEMO VIDEO -->
+        <!-- TEMPLATE GALLERY -->
+        <section class="gallery">
 
-            <div class="video-section">
-                <h2>Watch Card Demo 🎬</h2>
-
-                <div class="video-box">
-                    <p>🎥 Birthday Card Demo Video</p>
-                    <span>Video will be added here.</span>
+            <div class="gallery-heading">
+                <div>
+                    <span class="gallery-label">OUR DESIGNS</span>
+                    <h2>Choose Your Style</h2>
                 </div>
+
+                <span class="design-count">03 DESIGNS</span>
             </div>
 
-            <button class="get-btn" disabled>
-                GET THIS CARD 🔒
-            </button>
 
-            <p class="coming-note">Personalization Coming Soon ❤️</p>
+            <div class="card-grid">
+
+                <!-- DESIGN 1 -->
+                <article class="design-card available-card">
+
+                    <div class="design-image lovely-image">
+
+                        <div class="mini-browser">
+                            <i></i><i></i><i></i>
+                        </div>
+
+                        <div class="lovely-art">
+
+                            <span class="art-star">✦</span>
+
+                            <div class="lovely-cake">🎂</div>
+
+                            <h3>Happy Birthday</h3>
+
+                            <p>To someone special ♡</p>
+
+                            <div class="lovely-bottom">
+                                MADE WITH LOVE
+                            </div>
+
+                        </div>
+
+                        <span class="status available">
+                            ● AVAILABLE
+                        </span>
+
+                    </div>
+
+                    <div class="design-details">
+
+                        <span class="design-number">DESIGN 01</span>
+
+                        <h2>Lovely Birthday</h2>
+
+                        <p>
+                            A beautiful surprise filled with
+                            photos, music and memories.
+                        </p>
+
+                        <a href="#card-preview" class="card-btn">
+                            Explore Design <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DESIGN 2 -->
+                <article class="design-card locked-card">
+
+                    <div class="design-image magical-image">
+
+                        <div class="mini-browser">
+                            <i></i><i></i><i></i>
+                        </div>
+
+                        <div class="magical-art">
+
+                            <div class="magical-stars">✦ ✧ ✦</div>
+
+                            <div class="magical-cake">🎀</div>
+
+                            <h3>A Magical Day</h3>
+
+                            <p>Make a wish...</p>
+
+                            <div class="magical-bottom">
+                                YOUR FAIRYTALE BEGINS
+                            </div>
+
+                        </div>
+
+                        <span class="status coming">
+                            🔒 COMING SOON
+                        </span>
+
+                    </div>
+
+                    <div class="design-details">
+
+                        <span class="design-number">DESIGN 02</span>
+
+                        <h2>Magical Birthday</h2>
+
+                        <p>
+                            A dreamy birthday experience
+                            full of magic and surprises.
+                        </p>
+
+                        <button disabled class="disabled-btn">
+                            Coming Soon
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- DESIGN 3 -->
+                <article class="design-card locked-card">
+
+                    <div class="design-image memories-image">
+
+                        <div class="mini-browser">
+                            <i></i><i></i><i></i>
+                        </div>
+
+                        <div class="memories-art">
+
+                            <span class="memories-label">
+                                OUR LITTLE WORLD
+                            </span>
+
+                            <div class="memories-photos">
+                                <div>📸</div>
+                                <div>🌸</div>
+                                <div>💗</div>
+                            </div>
+
+                            <h3>Beautiful Memories</h3>
+
+                            <p>Every picture tells a story.</p>
+
+                            <div class="memories-bottom">♡</div>
+
+                        </div>
+
+                        <span class="status coming">
+                            🔒 COMING SOON
+                        </span>
+
+                    </div>
+
+                    <div class="design-details">
+
+                        <span class="design-number">DESIGN 03</span>
+
+                        <h2>Special Memories</h2>
+
+                        <p>
+                            A special collection of moments
+                            turned into a beautiful surprise.
+                        </p>
+
+                        <button disabled class="disabled-btn">
+                            Coming Soon
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SELECTED DESIGN PREVIEW -->
+        <section class="preview-section" id="card-preview">
+
+            <div class="preview-heading">
+
+                <span class="preview-label">TAKE A CLOSER LOOK</span>
+
+                <h2>
+                    Meet the
+                    <span>Lovely Birthday.</span>
+                </h2>
+
+                <p>
+                    A little website, a lot of memories.
+                    Here's a glimpse of what your surprise can look like.
+                </p>
+
+            </div>
+
+
+            <div class="preview-layout">
+
+                <div class="preview-showcase">
+
+                    <div class="showcase-top">
+
+                        <div class="showcase-dots">
+                            <i></i><i></i><i></i>
+                        </div>
+
+                        <span>YOUR SPECIAL WEBSITE</span>
+
+                        <span>•••</span>
+
+                    </div>
+
+                    <div class="showcase-content">
+
+                        <span class="showcase-small">
+                            A LITTLE SURPRISE FOR YOU
+                        </span>
+
+                        <div class="showcase-cake">🎂</div>
+
+                        <h3>
+                            Happy
+                            <span>Birthday!</span>
+                        </h3>
+
+                        <p>
+                            Today is all about you.
+                            Let's make it magical.
+                        </p>
+
+                        <div class="showcase-balloons">
+                            🎈 🎀 🎈
+                        </div>
+
+                        <div class="showcase-footer">
+                            MADE WITH ♡ JUST FOR YOU
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="preview-description">
+
+                    <span class="preview-number">01 / OUR FIRST DESIGN</span>
+
+                    <h3>Little details. Big emotions.</h3>
+
+                    <p>
+                        Give someone a surprise that feels personal.
+                        Add your favourite pictures, a special message
+                        and music to create a memorable birthday website.
+                    </p>
+
+                    <div class="preview-features">
+
+                        <div>
+                            <span>📸</span>
+                            <p>
+                                <strong>Photo Memories</strong>
+                                <small>Keep special moments together.</small>
+                            </p>
+                        </div>
+
+                        <div>
+                            <span>🎵</span>
+                            <p>
+                                <strong>Background Music</strong>
+                                <small>Add a song they will love.</small>
+                            </p>
+                        </div>
+
+                        <div>
+                            <span>💌</span>
+                            <p>
+                                <strong>Personal Message</strong>
+                                <small>Write something from your heart.</small>
+                            </p>
+                        </div>
+
+                    </div>
+
+ <a href="customize.html" class="get-card-btn"
+style="
+display: flex !important;
+width: fit-content !important;
+margin: 22px auto 0 !important;
+align-items: center !important;
+justify-content: center !important;
+padding: 11px 24px !important;
+background: linear-gradient(135deg, #eee5ff, #d9c5f5) !important;
+color: #654b85 !important;
+border: 1px solid #cbb4eb !important;
+border-radius: 30px !important;
+font-size: 13px !important;
+font-weight: 700 !important;
+letter-spacing: 0.4px !important;
+text-decoration: none !important;
+box-shadow: 0 5px 14px rgba(120,90,160,0.18) !important;
+cursor: pointer !important;
+">
+GET THIS CARD ✨
+</a>
+                    <span class="coming-note">
+                        Personalization Coming Soon ♡
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DEMO VIDEO -->
+        <section class="video-section">
+
+            <div class="video-heading">
+
+                <span class="preview-label">SEE THE MAGIC</span>
+
+                <h2>Watch the <span>Experience.</span></h2>
+
+                <p>
+                    Get a glimpse of how a birthday surprise
+                    comes to life.
+                </p>
+
+            </div>
+
+            <div class="video-box">
+
+                <div class="video-placeholder-icon">▶</div>
+
+                <h3>Birthday Website Demo</h3>
+
+                <p>
+                    Our demo video will be added here.
+                </p>
+
+                <span>COMING SOON</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- REVIEWS -->
+        <section class="review-section">
+
+            <span class="preview-label">YOUR FEEDBACK MATTERS</span>
+
+            <h2>Made for special moments.</h2>
+
+            <p>
+                Customer reviews will appear here once
+                our birthday designs are available.
+            </p>
+
+            <div class="review-placeholder">
+                <span>✦</span>
+                <strong>Reviews coming soon</strong>
+                <small>Be among the first to try our designs.</small>
+            </div>
 
         </section>
 
     </main>
 
+
+    <!-- FOOTER -->
     <footer>
-        Made with ❤️ by CardsByNaman
+
+        <a href="index.html" class="footer-logo">
+            CardsByNaman.
+        </a>
+
+        <p>Creating little moments of happiness.</p>
+
+        <div class="footer-bottom">
+            © 2026 CardsByNaman. Made with ♡
+        </div>
+
     </footer>
 
 </body>

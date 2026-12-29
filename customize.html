@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customize Your Birthday Website | CardsByNaman</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg,#100b20,#241039,#401747);
+    color: white;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    background: linear-gradient(90deg,#ff8fcf,#ffffff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-top: 25px;
+}
+
+header p {
+    color: #c8b5d5;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 22px;
+    backdrop-filter: blur(15px);
+}
+
+.card h2 {
+    font-size: 19px;
+    margin-bottom: 20px;
+    color: #ffaddd;
+}
+
+.field {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 9px;
+    color: #eee0f5;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 11px;
+    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.08);
+    color: white;
+    font-family: inherit;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #ff8fcf;
+}
+
+input[type="file"] {
+    padding: 12px;
+}
+
+input[type="file"]::file-selector-button {
+    background: #e879bd;
+    color: white;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 7px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #b8a5c5;
+}
+
+.note {
+    font-size: 11px;
+    color: #bca9c9;
+    margin-top: 7px;
+}
+
+.file-count {
+    color: #ffaddd;
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.next-btn {
+    width: 100%;
+    padding: 17px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(90deg,#ec70b5,#a64cba);
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 8px 25px rgba(220,90,180,0.25);
+    transition: .3s;
+}
+
+.next-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(220,90,180,0.4);
+}
+
+.back-btn {
+    display: block;
+    text-align: center;
+    color: #d9b5e8;
+    text-decoration: none;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    .card {
+        padding: 19px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <div class="logo">CardsByNaman ✨</div>
+    <h1>Customize Your Website</h1>
+    <p>Create a beautiful birthday surprise in just a few minutes.</p>
+</header>
+
+<form id="customizeForm">
+
+<!-- BASIC DETAILS -->
+
+<div class="card">
+<h2>🎂 Basic Details</h2>
+
+<div class="field">
+<label>Birthday Person's Name *</label>
+<input type="text" id="personName" placeholder="Enter name" required>
+</div>
+
+<div class="field">
+<label>Birthday Date *</label>
+<input type="date" id="birthdayDate" required>
+</div>
+
+<div class="field">
+<label>Website Passcode (4 Digits) *</label>
+<input type="password" id="passcode" maxlength="4"
+placeholder="Enter 4 digit passcode"
+inputmode="numeric" pattern="[0-9]{4}" required>
+</div>
+
+<div class="field">
+<label>Calendar Password *</label>
+<input type="text" id="calendarPassword"
+placeholder="Enter calendar password" required>
+</div>
+
+</div>
+
+<!-- PHOTOS -->
+
+<div class="card">
+<h2>📸 Birthday Memories</h2>
+
+<div class="field">
+<label>Upload Birthday Photos</label>
+<input type="file" id="birthdayPhotos" accept="image/*" multiple>
+<p class="note">Upload as many photos as you want. No fixed limit.</p>
+<p class="file-count" id="birthdayCount">0 photos selected</p>
+</div>
+
+<div class="field">
+<label>Upload Calendar Photos</label>
+<input type="file" id="calendarPhotos" accept="image/*" multiple>
+<p class="note">Optional – You can skip this.</p>
+<p class="file-count" id="calendarCount">0 photos selected</p>
+</div>
+
+</div>
+
+<!-- VIDEOS -->
+
+<div class="card">
+<h2>🎬 Special Videos</h2>
+
+<div class="field">
+<label>Upload Videos</label>
+<input type="file" id="videos" accept="video/*" multiple>
+<p class="note">Optional – Upload videos or continue without them.</p>
+<p class="file-count" id="videoCount">0 videos selected</p>
+</div>
+
+</div>
+
+<!-- MUSIC -->
+
+<div class="card">
+<h2>🎵 Background Music</h2>
+
+<div class="field">
+<label>Upload Birthday Song</label>
+<input type="file" id="music" accept="audio/*" multiple>
+<p class="note">Optional – Website can work without music.</p>
+<p class="file-count" id="musicCount">0 songs selected</p>
+</div>
+
+</div>
+
+<!-- MESSAGES -->
+
+<div class="card">
+<h2>💌 Birthday Messages</h2>
+
+<div class="field">
+<label>Birthday Letter</label>
+<textarea id="birthdayLetter"
+placeholder="Write a special birthday letter..."></textarea>
+</div>
+
+<div class="field">
+<label>Final Message</label>
+<textarea id="finalMessage"
+placeholder="Write your final surprise message..."></textarea>
+</div>
+
+</div>
+
+<button type="submit" class="next-btn" id="nextBtn">
+Continue to Preview ✨ →
+</button>
+
+</form>
+
+<a href="birthday.html" class="back-btn">← Go Back</a>
+
+</div>
+
+<script>
+
+const fileInputs = [
+    ["birthdayPhotos","birthdayCount","photos"],
+    ["calendarPhotos","calendarCount","photos"],
+    ["videos","videoCount","videos"],
+    ["music","musicCount","songs"]
+];
+
+fileInputs.forEach(([inputId,countId,type]) => {
+    document.getElementById(inputId).addEventListener("change",function() {
+        const count = this.files.length;
+        document.getElementById(countId).textContent =
+            count + " " + type + " selected";
+    });
+});
+
+function openDB() {
+    return new Promise((resolve,reject) => {
+
+        const request = indexedDB.open("CardsByNamanDB",1);
+
+        request.onupgradeneeded = function() {
+            const db = request.result;
+
+            if(!db.objectStoreNames.contains("media")) {
+                db.createObjectStore("media",{keyPath:"id"});
+            }
+        };
+
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+
+    });
+}
+
+function saveMedia(db,files) {
+    return new Promise((resolve,reject) => {
+
+        const transaction = db.transaction("media","readwrite");
+        const store = transaction.objectStore("media");
+
+        store.put({
+            id:"current",
+            birthdayPhotos:files.birthdayPhotos,
+            calendarPhotos:files.calendarPhotos,
+            videos:files.videos,
+            music:files.music
+        });
+
+        transaction.oncomplete = () => resolve();
+        transaction.onerror = () => reject(transaction.error);
+
+    });
+}
+
+document.getElementById("customizeForm").addEventListener("submit",async function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("personName").value.trim();
+    const date = document.getElementById("birthdayDate").value;
+    const passcode = document.getElementById("passcode").value;
+    const calendarPassword = document.getElementById("calendarPassword").value.trim();
+
+    if(!name || !date || !calendarPassword) {
+        alert("Please fill all required details.");
+        return;
+    }
+
+    if(!/^[0-9]{4}$/.test(passcode)) {
+        alert("Please enter a valid 4 digit passcode.");
+        return;
+    }
+
+    const btn = document.getElementById("nextBtn");
+    btn.disabled = true;
+    btn.textContent = "Saving Your Website...";
+
+    try {
+
+        const draft = {
+            personName:name,
+            birthdayDate:date,
+            passcode:passcode,
+            calendarPassword:calendarPassword,
+            birthdayLetter:document.getElementById("birthdayLetter").value,
+            finalMessage:document.getElementById("finalMessage").value
+        };
+
+        sessionStorage.setItem(
+            "cardsByNamanDraft",
+            JSON.stringify(draft)
+        );
+
+        const files = {
+            birthdayPhotos:Array.from(document.getElementById("birthdayPhotos").files),
+            calendarPhotos:Array.from(document.getElementById("calendarPhotos").files),
+            videos:Array.from(document.getElementById("videos").files),
+            music:Array.from(document.getElementById("music").files)
+        };
+
+        const db = await openDB();
+        await saveMedia(db,files);
+        db.close();
+
+        window.location.href = "design.html";
+
+    } catch(error) {
+
+        console.error(error);
+        alert("Saving failed. Please try again.");
+
+        btn.disabled = false;
+        btn.textContent = "Continue to Preview ✨ →";
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
